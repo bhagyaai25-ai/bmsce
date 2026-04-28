@@ -1,0 +1,6 @@
+{
+  "name": "UniBus - Smart College Bus Tracker",
+  "description": "A smart assistant for calculating bus ETAs and tracking transit status with real-time delay adjustments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
